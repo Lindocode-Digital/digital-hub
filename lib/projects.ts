@@ -157,4 +157,21 @@ export const projects: Project[] = [
       artistPlatform: "DigitalHub",
     },
   },
+  {
+    cardId: "05",
+    slug: "/",
+    domain: "kozuku.lindocode.com",
+    title: "Kozuku",
+    cardTitle: "Kozuku",
+    cardSubtitle: "Planner",
+    description: [
+      "A nudge when it matters",
+      "Kozuku helps you prioritize notifications and reminders. A small companion leans in from the edge of your screen when something matters, and you decide how hard it tries for each person, app or plan. It's a planner too, with reminders, lists, birthdays, medicine, water and exercise. Miss a workout and Kozuku works out your next days again.",
+    ],
+    extra: "Gives you a nudge when something matters.",
+    image: "/digitalhub/projects/kozuku-card.webp",
+    background: "/digitalhub/projects/kozuku-preview.webp",
+    color: "",
+    link: "https://kozuku.lindocode.com",
+  },
 ];
